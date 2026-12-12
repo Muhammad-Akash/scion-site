@@ -3,13 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scion — Say the idea. Get a live website or app.</title>
-<meta name="description" content="Scion builds websites and React Native apps from a sentence, a voice note, or a screenshot. Bangla and English. Live preview, full source, runnable export.">
-<meta name="theme-color" content="#0d0d0d">
-<meta property="og:title" content="Scion — build from a sentence">
-<meta property="og:description" content="Website or mobile app, built from one message. Bangla & English voice, image-to-build, live preview, full source.">
+<title>Scion — Say the idea. Ship a live website or mobile app.</title>
+<meta name="description" content="Scion builds real websites and Expo React Native mobile apps from a sentence, a voice note, or a screenshot. Bangla &amp; English. Live phone preview, full source export.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Scion — Say the idea. Ship a live website or app.">
+<meta property="og:description" content="Real websites and React Native apps built right on your phone. Bangla &amp; English voice, live preview, full source export.">
+<meta property="og:image" content="./assets/demo-chat-light.png">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23f0f0ee'/%3E%3Cpath d='M12 4.6L19.4 12L12 19.4L4.6 12Z' fill='none' stroke='%230d0d0d' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M12 9.4L14.6 12L12 14.6L9.4 12Z' fill='%230d0d0d'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23f4f4f2'/%3E%3Cpath d='M12 4.6L19.4 12L12 19.4L4.6 12Z' fill='none' stroke='%2309090b' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M12 9.4L14.6 12L12 14.6L9.4 12Z' fill='%2309090b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -29,6 +33,7 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#showcase">Real builds</a>
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
       <a href="#pricing">Pricing</a>
@@ -45,7 +50,7 @@
           <path d="M20 14.4A8.4 8.4 0 1 1 9.6 4a6.8 6.8 0 0 0 10.4 10.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
         </svg>
       </button>
-      <a class="btn btn-sm" href="#download">Get Scion</a>
+      <a class="btn btn-sm" href="#download">Download APK</a>
       <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
@@ -59,154 +64,279 @@
 
   <!-- hero -->
   <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> AI app &amp; website builder</p>
-        <h1>Say the idea.<br>Get a live website or app.</h1>
+        <p class="eyebrow"><span class="dot"></span> Built for Android · 16 MB light APK</p>
+        <h1>Say the idea.<br>Ship a <em>live</em> website or app.</h1>
         <p class="lede">
-          Type it, say it in Bangla or English, or drop a screenshot. Scion builds the
-          thing, shows it on a phone, and hands you the source.
+          Type a sentence, speak in Bangla or English, or attach a reference photo. Scion
+          designs, codes, and previews a real website or React Native mobile app right on
+          your phone — then hands you the full source.
         </p>
         <div class="cta-row">
-          <a class="btn btn-lg" href="#download">Get the Android app</a>
-          <a class="btn btn-lg ghost" href="#how">See how it works</a>
+          <a class="btn btn-lg" href="./scion.apk" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Download Android APK
+          </a>
+          <a class="btn btn-lg ghost" href="#showcase">See real outputs</a>
         </div>
         <ul class="hero-facts">
-          <li>20 builds free, one hour</li>
-          <li>Failed builds cost nothing</li>
-          <li>Your code, exported</li>
+          <li><strong>20 builds free</strong> · 1-hour trial</li>
+          <li><strong>16 MB</strong> · arm64 &amp; armv7</li>
+          <li><strong>0 tokens</strong> on failed builds</li>
         </ul>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <div class="phone">
-          <div class="phone-top">
-            <span class="phone-dot"></span>
-            <span class="phone-title">Scion</span>
-          </div>
-          <div class="chat">
-            <div class="bubble user">Build a menu site for a two-person bakery</div>
-            <div class="bubble bot">
-              <span class="avatar">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M12 3L20 12L12 21L4 12L12 3Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
-                  <path d="M12 8.5L15.5 12L12 15.5L8.5 12L12 8.5Z" fill="currentColor"/>
-                </svg>
-              </span>
-              <span>Building — layout, menu, hours…</span>
-            </div>
-            <div class="bubble bot done">
-              <span class="avatar">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M12 3L20 12L12 21L4 12L12 3Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
-                  <path d="M12 8.5L15.5 12L12 15.5L8.5 12L12 8.5Z" fill="currentColor"/>
-                </svg>
-              </span>
-              <span>Live. <em>index.html · 214 lines</em></span>
-            </div>
-          </div>
-          <div class="preview">
-            <div class="preview-bar"><span></span><span></span><span></span></div>
-            <div class="preview-body">
-              <div class="pv-line w60"></div>
-              <div class="pv-line w40 muted"></div>
-              <div class="pv-cards">
-                <div class="pv-card"></div>
-                <div class="pv-card"></div>
-                <div class="pv-card"></div>
-              </div>
-              <div class="pv-line w80 muted"></div>
-              <div class="pv-line w50 muted"></div>
-            </div>
+      <!-- Dual real-device composition -->
+      <div class="hero-stage">
+        <figure class="device-frame device-back" aria-label="Live React Native mobile app built inside Scion">
+          <div class="device-notch" aria-hidden="true"></div>
+          <img src="./assets/demo-app-pomodoro.png" alt="Focus Pomodoro Study Studio mobile app built with Scion" width="412" height="892">
+          <figcaption class="device-pill">
+            <span class="pill-dot"></span> Built Mobile App
+          </figcaption>
+        </figure>
+
+        <figure class="device-frame device-front" aria-label="Actual Scion Android chat interface">
+          <div class="device-notch" aria-hidden="true"></div>
+          <img src="./assets/demo-chat-light.png" alt="Scion Android app showing live build progress checklist for Aurelia Studio" width="1080" height="2424">
+          <figcaption class="device-pill front">
+            <span class="pill-dot"></span> Scion on Pixel 9a
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- interactive real-app showcase -->
+  <section class="section showcase-section" id="showcase">
+    <div class="wrap">
+      <header class="section-head split">
+        <div>
+          <p class="kicker">Real screenshots · zero mockups</p>
+          <h2>From one prompt to a working product</h2>
+        </div>
+        <p>Every image below is captured directly from Scion on Android and real websites &amp; mobile apps generated inside it.</p>
+      </header>
+
+      <!-- Interactive Demo Switcher -->
+      <div class="demo-tabs" role="tablist" aria-label="App demonstration screens">
+        <button class="demo-tab active" role="tab" aria-selected="true" data-demo="chat" type="button">
+          <span class="tab-idx">01</span> Live AI Builder
+        </button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-demo="website" type="button">
+          <span class="tab-idx">02</span> Generated Website
+        </button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-demo="photoapp" type="button">
+          <span class="tab-idx">03</span> Photo Editor App
+        </button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-demo="focusapp" type="button">
+          <span class="tab-idx">04</span> Pomodoro App
+        </button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-demo="controls" type="button">
+          <span class="tab-idx">05</span> Bangla &amp; Themes
+        </button>
+      </div>
+
+      <div class="demo-stage reveal">
+        <div class="demo-phone-wrap">
+          <div class="device-frame demo-phone">
+            <div class="device-notch" aria-hidden="true"></div>
+            <img id="demoImg" src="./assets/demo-chat-light.png" alt="Scion chat screen showing live checklist progress">
           </div>
         </div>
+
+        <div class="demo-info">
+          <span class="demo-badge" id="demoBadge">Live on Android</span>
+          <h3 id="demoTitle">Watch every step assemble in real time</h3>
+          <p class="demo-desc" id="demoDesc">
+            Describe what you want in plain English or Bangla. Scion acknowledges your exact
+            task, tracks each build milestone with a live checklist, and lights up Ready when
+            your preview is live.
+          </p>
+
+          <div class="demo-prompt-box">
+            <span class="prompt-label">Prompt / Context</span>
+            <p class="prompt-text" id="demoPrompt">“make a simple html css landing page.”</p>
+          </div>
+
+          <ul class="demo-points" id="demoPoints">
+            <li>Task-aware progress card tailored to every edit</li>
+            <li>One-tap Preview, Copy, and Version History snapshots</li>
+            <li>Voice dictation in English &amp; বাংলা with live waveform</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Full visual gallery strip -->
+      <div class="gallery-strip">
+        <figure class="shot-card reveal" data-jump="chat">
+          <div class="shot-media">
+            <img src="./assets/demo-chat-light.png" alt="Scion AI chat build progress card" loading="lazy">
+          </div>
+          <figcaption>
+            <strong>AI Build Feed</strong>
+            <span>Real-time checklist &amp; Ready card</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card reveal" data-jump="website">
+          <div class="shot-media">
+            <img src="./assets/demo-preview-aurelia.png" alt="Aurelia Studio editorial landing page generated by Scion" loading="lazy">
+          </div>
+          <figcaption>
+            <strong>Aurelia Studio</strong>
+            <span>HTML · CSS · JS editorial site</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card reveal" data-jump="photoapp">
+          <div class="shot-media">
+            <img src="./assets/demo-app-lumen.png" alt="Lumen Photo Studio mobile app generated by Scion" loading="lazy">
+          </div>
+          <figcaption>
+            <strong>Lumen Photo Studio</strong>
+            <span>React Native · filters &amp; editor</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card reveal" data-jump="focusapp">
+          <div class="shot-media">
+            <img src="./assets/demo-app-pomodoro.png" alt="Focus Pomodoro Study Studio mobile app generated by Scion" loading="lazy">
+          </div>
+          <figcaption>
+            <strong>Focus Study Studio</strong>
+            <span>React Native · timer &amp; task tracker</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card reveal" data-jump="controls">
+          <div class="shot-media">
+            <img src="./assets/demo-menu-light.png" alt="Scion navigation drawer with Bangla/English and Dark/Light switchers" loading="lazy">
+          </div>
+          <figcaption>
+            <strong>Workspace Drawer</strong>
+            <span>EN / বাংলা · Dark &amp; Light · History</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
   <!-- how -->
-  <section class="section" id="how">
+  <section class="section alt" id="how">
     <div class="wrap">
       <header class="section-head">
-        <h2>Three steps, ten seconds</h2>
-        <p>The whole loop fits in one screen of chat.</p>
+        <p class="kicker">Workflow</p>
+        <h2>Three steps, one chat screen</h2>
+        <p>No terminal, no laptop, no boilerplate setup. Just describe and iterate.</p>
       </header>
 
       <ol class="steps">
-        <li class="step">
+        <li class="step reveal">
           <span class="step-num">01</span>
-          <h3>Describe it</h3>
-          <p>One sentence, a voice note, or a screenshot of a design you like. Bangla works as well as English.</p>
+          <h3>Speak, type, or snap</h3>
+          <p>Write a sentence, dictate in Bangla or English with the live mic waveform, or attach a reference image from your gallery or camera.</p>
         </li>
-        <li class="step">
+        <li class="step reveal">
           <span class="step-num">02</span>
-          <h3>Watch it build</h3>
-          <p>Scion writes the files and renders them live on an iPhone or Pixel frame — no build step, no waiting on a server.</p>
+          <h3>Watch it build live</h3>
+          <p>Scion streams task-specific steps, pulls real topical photography when needed, and renders a live interactive preview on your phone.</p>
         </li>
-        <li class="step">
+        <li class="step reveal">
           <span class="step-num">03</span>
-          <h3>Take it</h3>
-          <p>Ask for a change in plain language. When it's right, export the source or the whole project as a zip.</p>
+          <h3>Refine, share, or export</h3>
+          <p>Ask for edits in plain language, roll back any version with one tap, share a live link, or export the full project as a clean zip.</p>
         </li>
       </ol>
     </div>
   </section>
 
   <!-- features -->
-  <section class="section alt" id="features">
+  <section class="section" id="features">
     <div class="wrap">
-      <header class="section-head">
-        <h2>One app, two kinds of build</h2>
-        <p>Websites come out as static files. Mobile apps come out as a real Expo React Native project.</p>
+      <header class="section-head split">
+        <div>
+          <p class="kicker">Capabilities</p>
+          <h2>One lightweight app, two real outputs</h2>
+        </div>
+        <p>Websites export as clean static HTML/CSS/JS. Mobile apps export as runnable Expo React Native projects.</p>
       </header>
 
       <div class="grid">
-        <article class="card">
-          <h3>Website or mobile app</h3>
-          <p>Say "landing page" and you get HTML, CSS and JS. Say "mobile app" and you get an Expo project with screens that actually navigate.</p>
+        <article class="card reveal">
+          <div class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M8 20h8M12 18v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Websites &amp; React Native apps</h3>
+          <p>Flip the pill between Website and Mobile app. Get responsive editorial landing pages or interactive multi-tab React Native screens.</p>
         </article>
-        <article class="card">
-          <h3>Bangla and English voice</h3>
-          <p>Speak the brief. Bangla or English, mixed if you like — the build follows the language you asked in.</p>
+
+        <article class="card reveal">
+          <div class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Bangla &amp; English voice</h3>
+          <p>Tap the mic and speak naturally in বাংলা or English — even mixed. The live red waveform captures your brief and builds in your language.</p>
         </article>
-        <article class="card">
-          <h3>Build from an image</h3>
-          <p>Send a screenshot and Scion reads the layout, spacing and type, then rebuilds it as real code.</p>
+
+        <article class="card reveal">
+          <div class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10" r="1.5" fill="currentColor"/><path d="M4.5 16.5l4.8-4.5 3.7 3.5 2.6-2.4 3.9 3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Reference images &amp; real photos</h3>
+          <p>Drop a screenshot to recreate a layout, or attach your own product photo to embed directly inside the generated site or app.</p>
         </article>
-        <article class="card">
-          <h3>Live device preview</h3>
-          <p>Every build renders inside a phone frame so you see it at real size instead of a stretched desktop canvas.</p>
+
+        <article class="card reveal">
+          <div class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 6v6l4 2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <h3>One-tap Version History</h3>
+          <p>Every build turn saves an automatic snapshot. Experiment boldly and roll back to any earlier version in a single tap.</p>
         </article>
-        <article class="card">
-          <h3>Full source, no lock-in</h3>
-          <p>Files are plain. Export them, open them in your editor, ship them. Nothing depends on Scion to run.</p>
+
+        <article class="card reveal">
+          <div class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 9l-3 3 3 3M16 9l3 3-3 3M13.5 6l-3 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Inspect code &amp; export .zip</h3>
+          <p>Browse syntax-highlighted source files right in the app, then download the complete self-contained zip with zero vendor lock-in.</p>
         </article>
-        <article class="card">
-          <h3>Edits that remember</h3>
-          <p>Scion keeps the project in mind, so "make the header smaller" changes what you already have instead of starting over.</p>
+
+        <article class="card reveal">
+          <div class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M10 14l4-4M7.5 11.5l-2 2a3.5 3.5 0 0 0 5 5l2-2M16.5 12.5l2-2a3.5 3.5 0 0 0-5-5l-2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Instant public share links</h3>
+          <p>Share any project with clients or friends via a clean public URL, and rename or customize your share slug anytime.</p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- pricing -->
-  <section class="section" id="pricing">
+  <section class="section alt" id="pricing">
     <div class="wrap">
       <header class="section-head">
-        <h2>Monthly packages</h2>
-        <p>Transparent limits. Failed builds cost 0 tokens.</p>
+        <p class="kicker">Pricing in BDT</p>
+        <h2>Simple monthly packages</h2>
+        <p>Transparent limits, local payments, and failed builds always cost 0 tokens.</p>
       </header>
 
-      <div class="trial-strip">
+      <div class="trial-strip reveal">
         <div>
-          <strong>Try it free for one hour.</strong>
-          <span>20 builds · 60 minutes · once per account · no card</span>
+          <strong>Try Scion free for one hour.</strong>
+          <span>20 builds · 60 minutes · once per account · no card required</span>
         </div>
-        <a class="btn btn-sm" href="#download">Start the hour</a>
+        <a class="btn btn-sm" href="#download">Start free hour</a>
       </div>
 
       <div class="plans">
-        <article class="plan">
+        <article class="plan reveal">
           <h3>Starter</h3>
           <p class="plan-for">One person shipping real projects</p>
           <p class="price"><span class="cur">৳</span>500<span class="per">/month</span></p>
@@ -220,7 +350,7 @@
           <a class="btn ghost full" href="#download">Start on ৳500</a>
         </article>
 
-        <article class="plan featured">
+        <article class="plan featured reveal">
           <span class="badge">Most popular</span>
           <h3>Pro</h3>
           <p class="plan-for">Freelancers with client deadlines</p>
@@ -232,10 +362,10 @@
             <li>Public share links for clients</li>
             <li>Priority lane at peak hours</li>
           </ul>
-          <a class="btn full" href="#download">Most popular</a>
+          <a class="btn full" href="#download">Get Pro · ৳1,290</a>
         </article>
 
-        <article class="plan">
+        <article class="plan reveal">
           <h3>Studio</h3>
           <p class="plan-for">Small teams shipping all week</p>
           <p class="price"><span class="cur">৳</span>2,490<span class="per">/month</span></p>
@@ -246,7 +376,7 @@
             <li>Top of the queue, always</li>
             <li>VAT invoice on request</li>
           </ul>
-          <a class="btn ghost full" href="#download">For teams</a>
+          <a class="btn ghost full" href="#download">Choose Studio</a>
         </article>
       </div>
 
@@ -258,59 +388,71 @@
   </section>
 
   <!-- download -->
-  <section class="section alt" id="download">
+  <section class="section" id="download">
     <div class="wrap download">
-      <div>
-        <h2>Install it on Android</h2>
-        <p class="lede">Android 7 or newer. Signed build, no store account needed.</p>
+      <div class="download-copy">
+        <p class="kicker">Direct install</p>
+        <h2>Install the light Android APK</h2>
+        <p class="lede">Android 7 or newer. Signed standalone build — shrunk to just 16 MB for fast mobile downloads, no Play Store account required.</p>
         <ol class="install">
-          <li>Download the APK below.</li>
-          <li>Open it. If Android asks, allow installing from this app.</li>
-          <li>Play Protect may warn — that's normal for a sideloaded build. Choose <em>Install anyway</em>.</li>
-          <li>Sign up with an email and start the free hour.</li>
+          <li>Tap <strong>Download APK</strong> to save the 16 MB signed installer.</li>
+          <li>Open the downloaded file and allow installing from your browser if prompted.</li>
+          <li>If Play Protect shows a sideload notice, choose <em>Install anyway</em>.</li>
+          <li>Sign up with your email and start your free 1-hour, 20-build trial.</li>
         </ol>
       </div>
-      <div class="download-card">
-        <p class="dl-label">Current build</p>
-        <p class="dl-version">0.2.0 <span>· Android</span></p>
-        <a class="btn btn-lg full" id="apkLink" href="./scion.apk" download>Download APK</a>
-        <p class="dl-note" id="apkNote">~70 MB · arm64</p>
-        <p class="dl-note muted">Builds talk to a server that may sleep. If the app says it can't reach Scion, try again in a minute.</p>
+      <div class="download-card reveal">
+        <div class="dl-head">
+          <div>
+            <p class="dl-label">Current release</p>
+            <p class="dl-version">v0.2.0 <span>· Light APK</span></p>
+          </div>
+          <span class="dl-chip">16 MB</span>
+        </div>
+        <a class="btn btn-lg full" id="apkLink" href="./scion.apk" download="Scion-v0.2.0.apk">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Download Scion APK
+        </a>
+        <p class="dl-note" id="apkNote">~16 MB · Android 7+ (arm64-v8a &amp; armeabi-v7a)</p>
+        <p class="dl-note muted">Signed release build. Works on all modern 64-bit and 32-bit Android phones.</p>
       </div>
     </div>
   </section>
 
   <!-- faq -->
-  <section class="section" id="faq">
+  <section class="section alt" id="faq">
     <div class="wrap narrow">
       <header class="section-head">
-        <h2>Questions</h2>
+        <p class="kicker">FAQ</p>
+        <h2>Common questions</h2>
       </header>
 
       <div class="faq">
-        <details>
+        <details open>
           <summary>Is it a website builder or a coding assistant?</summary>
-          <p>Both, but it doesn't stop at code. You get a running preview in the same turn, then the files.</p>
+          <p>Both — and it doesn't stop at code snippets. You get a running interactive preview in the same turn, plus syntax-highlighted source files and a full zip export.</p>
         </details>
         <details>
           <summary>Does it really understand Bangla?</summary>
-          <p>Yes — for the voice input and for the build itself. If you ask in Bangla, the copy and direction come out Bangla.</p>
+          <p>Yes — both for voice dictation and for the generated app or website itself. Ask in বাংলা and the UI labels, headings, and typography come out in natural Bengali.</p>
         </details>
         <details>
           <summary>What do I get at the end?</summary>
-          <p>A zip of the project. Websites are static HTML/CSS/JS. Mobile apps are an Expo React Native project you can run or build yourself.</p>
+          <p>A downloadable zip of the entire project. Websites come out as clean HTML, CSS, and JS. Mobile apps come out as an Expo React Native project you can run or build yourself.</p>
         </details>
         <details>
-          <summary>What happens when my hour ends?</summary>
-          <p>The build in progress finishes. The next one asks you to pick a plan. Nothing renews on its own and no card is stored.</p>
+          <summary>What happens when my free hour ends?</summary>
+          <p>The build in progress finishes normally. Your projects stay saved, and the next build asks you to pick a plan. Nothing auto-renews and no card is stored.</p>
         </details>
         <details>
           <summary>Can I sell what I build?</summary>
-          <p>On Starter and above, yes — the licence covers commercial use of exported code.</p>
+          <p>On Starter and above, yes — the licence covers full commercial use of your exported code for client work or your own business.</p>
         </details>
         <details>
-          <summary>Which model does it use?</summary>
-          <p>Scion doesn't ship a model picker. It routes each request to whichever engine is healthy and returns the result as Scion.</p>
+          <summary>Why is the APK only 16 MB now?</summary>
+          <p>We stripped desktop emulator binaries and enabled native library compression, keeping full support for both 64-bit and 32-bit Android phones at less than a quarter of the old size.</p>
         </details>
       </div>
     </div>
@@ -329,10 +471,11 @@
       </span>
       <div>
         <strong>Scion</strong>
-        <p>Built in Bangladesh. Websites and apps from a sentence.</p>
+        <p>Built in Bangladesh. Websites and mobile apps from a sentence.</p>
       </div>
     </div>
     <nav class="footer-nav" aria-label="Footer">
+      <a href="#showcase">Real builds</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
