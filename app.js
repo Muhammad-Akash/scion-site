@@ -88,6 +88,7 @@
   var DEMOS = {
     chat: {
       img: "./assets/demo-chat-light.png",
+      screenTheme: "light",
       alt: "Scion Android app showing live build progress checklist for Aurelia Studio",
       badge: "Live on Android",
       title: "Watch every step assemble in real time",
@@ -101,6 +102,7 @@
     },
     website: {
       img: "./assets/demo-preview-aurelia.png",
+      screenTheme: "light",
       alt: "Aurelia Studio editorial landing page built by Scion",
       badge: "Generated Website · HTML · CSS · JS",
       title: "Editorial landing pages with real photography",
@@ -114,6 +116,7 @@
     },
     photoapp: {
       img: "./assets/demo-app-lumen.png",
+      screenTheme: "dark",
       alt: "Lumen Photo Studio mobile app built with Scion",
       badge: "Generated Mobile App · React Native",
       title: "Interactive React Native apps right on your phone",
@@ -127,6 +130,7 @@
     },
     focusapp: {
       img: "./assets/demo-app-pomodoro.png",
+      screenTheme: "dark",
       alt: "Focus Pomodoro Study Studio mobile app built with Scion",
       badge: "Generated Mobile App · React Native",
       title: "Complete tools with timers, charts & task lists",
@@ -140,6 +144,7 @@
     },
     controls: {
       img: "./assets/demo-menu-light.png",
+      screenTheme: "light",
       alt: "Scion workspace drawer with Bangla/English and Dark/Light switchers",
       badge: "Workspace & Bilingual UI",
       title: "Built for English & বাংলা from day one",
@@ -154,6 +159,7 @@
   };
 
   var tabs = document.querySelectorAll(".demo-tab");
+  var demoFrame = document.getElementById("demoFrame");
   var demoImg = document.getElementById("demoImg");
   var demoBadge = document.getElementById("demoBadge");
   var demoTitle = document.getElementById("demoTitle");
@@ -169,6 +175,10 @@
       t.classList.toggle("active", active);
       t.setAttribute("aria-selected", active ? "true" : "false");
     });
+    if (demoFrame) {
+      demoFrame.classList.toggle("dark-screen", d.screenTheme === "dark");
+      demoFrame.classList.toggle("light-screen", d.screenTheme !== "dark");
+    }
     if (demoImg) {
       demoImg.style.opacity = "0.25";
       setTimeout(function () {

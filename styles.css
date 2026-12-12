@@ -254,69 +254,118 @@ figure { margin: 0; }
 }
 .hero-facts strong { color: var(--text); font-weight: 600; }
 
-/* Dual real-phone stage */
+/* Dual real-phone stage — straight frames (no rotate blur) + crisp 9:41 chrome */
 .hero-stage {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 540px;
+  min-height: 580px;
 }
 
 .device-frame {
   position: relative;
-  border-radius: 36px;
+  border-radius: 38px;
   padding: 9px;
   background: var(--phone-bezel);
   border: 1px solid var(--phone-ring);
   box-shadow: var(--shadow);
   overflow: visible;
 }
-.device-frame img {
-  width: 100%;
-  height: auto;
-  border-radius: 27px;
-  background: #0d0d0d;
-  display: block;
+
+.device-screen {
+  border-radius: 29px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #0d0d10;
 }
-.device-notch {
-  position: absolute;
-  top: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 56px;
-  height: 12px;
-  border-radius: 999px;
-  background: #0a0a0c;
-  z-index: 3;
-  opacity: 0.85;
+.device-frame.light-screen .device-screen {
+  background: #f8f8f6;
+}
+.device-frame.dark-screen .device-screen {
+  background: #0b0d14;
 }
 
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 18px 7px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  user-select: none;
+}
+.device-frame.light-screen .status-bar {
+  background: #f8f8f6;
+  color: #141413;
+}
+.device-frame.dark-screen .status-bar {
+  background: #0b0d14;
+  color: #f4f4f2;
+}
+.sb-time { min-width: 34px; }
+.sb-island {
+  width: 56px;
+  height: 14px;
+  border-radius: 999px;
+  background: #09090b;
+}
+.sb-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.sb-icons svg { height: 9.5px; width: auto; display: block; }
+
+.device-screen img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.home-bar {
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-bar::after {
+  content: "";
+  width: 34%;
+  height: 3.5px;
+  border-radius: 999px;
+}
+.device-frame.light-screen .home-bar { background: #f8f8f6; }
+.device-frame.light-screen .home-bar::after { background: rgba(20, 20, 19, 0.28); }
+.device-frame.dark-screen .home-bar { background: #0b0d14; }
+.device-frame.dark-screen .home-bar::after { background: rgba(255, 255, 255, 0.28); }
+
 .device-front {
-  width: 266px;
+  width: 274px;
   z-index: 2;
-  transform: translateX(-56px) rotate(-1.5deg);
-  transition: transform .45s cubic-bezier(.2, .8, .2, 1);
+  transform: translateX(-64px);
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1);
 }
 .hero-stage:hover .device-front {
-  transform: translateX(-60px) translateY(-4px) rotate(-0.5deg);
+  transform: translateX(-64px) translateY(-4px);
 }
 
 .device-back {
   position: absolute;
   right: 0;
-  top: 44px;
-  width: 232px;
+  top: 46px;
+  width: 242px;
   z-index: 1;
-  transform: rotate(5deg);
-  opacity: 0.96;
-  transition: transform .45s cubic-bezier(.2, .8, .2, 1);
-}
-.device-back .device-pill {
-  left: 62%;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1);
 }
 .hero-stage:hover .device-back {
-  transform: translateX(6px) translateY(-4px) rotate(6deg);
+  transform: translateY(-4px);
+}
+.device-back .device-pill {
+  left: 60%;
 }
 
 .device-pill {
@@ -430,10 +479,10 @@ figure { margin: 0; }
   justify-content: center;
 }
 .demo-phone {
-  width: min(290px, 100%);
+  width: min(304px, 100%);
 }
-.demo-phone img {
-  aspect-ratio: 9 / 19.6;
+.demo-phone .device-screen img {
+  aspect-ratio: 9 / 18.4;
   object-fit: cover;
   object-position: top;
   transition: opacity .22s ease;
@@ -759,9 +808,9 @@ figure { margin: 0; }
   .nav a { padding: 12px; font-size: 0.98rem; }
   .menu-btn { display: inline-grid; }
   .header-actions { margin-left: auto; }
-  .hero-stage { min-height: 420px; }
-  .device-front { width: 215px; transform: translateX(-26px) rotate(-1deg); }
-  .device-back { width: 185px; right: 4px; top: 28px; }
+  .hero-stage { min-height: 440px; }
+  .device-front { width: 220px; transform: translateX(-34px); }
+  .device-back { width: 192px; right: 2px; top: 32px; }
   .gallery-strip { grid-template-columns: repeat(2, 1fr); }
   .grid { grid-template-columns: 1fr; }
   .trial-strip { flex-direction: column; align-items: flex-start; }

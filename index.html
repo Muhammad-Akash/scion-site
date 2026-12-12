@@ -90,21 +90,41 @@
         </ul>
       </div>
 
-      <!-- Dual real-device composition -->
+      <!-- Dual real-device composition (straight, zero sub-pixel blur, clean 9:41 chrome) -->
       <div class="hero-stage">
-        <figure class="device-frame device-back" aria-label="Live React Native mobile app built inside Scion">
-          <div class="device-notch" aria-hidden="true"></div>
-          <img src="./assets/demo-app-pomodoro.png" alt="Focus Pomodoro Study Studio mobile app built with Scion" width="412" height="892">
+        <figure class="device-frame device-back dark-screen" aria-label="Live React Native mobile app built inside Scion">
+          <div class="device-screen">
+            <div class="status-bar" aria-hidden="true">
+              <span class="sb-time">9:41</span>
+              <span class="sb-island"></span>
+              <span class="sb-icons">
+                <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.8"/><rect x="4.5" y="5" width="3" height="7" rx="0.8"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="12" rx="0.8"/></svg>
+                <svg viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="19" height="10" rx="2.5" stroke="currentColor" stroke-width="1.4"/><rect x="3" y="3" width="15" height="6" rx="1" fill="currentColor"/><rect x="21" y="4" width="2" height="4" rx="0.8" fill="currentColor"/></svg>
+              </span>
+            </div>
+            <img src="./assets/demo-app-pomodoro.png" alt="Focus Pomodoro Study Studio mobile app built with Scion" width="1236" height="2520">
+            <div class="home-bar" aria-hidden="true"></div>
+          </div>
           <figcaption class="device-pill">
             <span class="pill-dot"></span> Built Mobile App
           </figcaption>
         </figure>
 
-        <figure class="device-frame device-front" aria-label="Actual Scion Android chat interface">
-          <div class="device-notch" aria-hidden="true"></div>
-          <img src="./assets/demo-chat-light.png" alt="Scion Android app showing live build progress checklist for Aurelia Studio" width="1080" height="2424">
+        <figure class="device-frame device-front light-screen" aria-label="Actual Scion Android chat interface">
+          <div class="device-screen">
+            <div class="status-bar" aria-hidden="true">
+              <span class="sb-time">9:41</span>
+              <span class="sb-island"></span>
+              <span class="sb-icons">
+                <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.8"/><rect x="4.5" y="5" width="3" height="7" rx="0.8"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="12" rx="0.8"/></svg>
+                <svg viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="19" height="10" rx="2.5" stroke="currentColor" stroke-width="1.4"/><rect x="3" y="3" width="15" height="6" rx="1" fill="currentColor"/><rect x="21" y="4" width="2" height="4" rx="0.8" fill="currentColor"/></svg>
+              </span>
+            </div>
+            <img src="./assets/demo-chat-light.png" alt="Scion Android app showing live build progress checklist for Aurelia Studio" width="1080" height="2234">
+            <div class="home-bar" aria-hidden="true"></div>
+          </div>
           <figcaption class="device-pill front">
-            <span class="pill-dot"></span> Scion on Pixel 9a
+            <span class="pill-dot"></span> Scion App
           </figcaption>
         </figure>
       </div>
@@ -143,9 +163,19 @@
 
       <div class="demo-stage reveal">
         <div class="demo-phone-wrap">
-          <div class="device-frame demo-phone">
-            <div class="device-notch" aria-hidden="true"></div>
-            <img id="demoImg" src="./assets/demo-chat-light.png" alt="Scion chat screen showing live checklist progress">
+          <div class="device-frame demo-phone light-screen" id="demoFrame">
+            <div class="device-screen">
+              <div class="status-bar" aria-hidden="true">
+                <span class="sb-time">9:41</span>
+                <span class="sb-island"></span>
+                <span class="sb-icons">
+                  <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.8"/><rect x="4.5" y="5" width="3" height="7" rx="0.8"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="12" rx="0.8"/></svg>
+                  <svg viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="19" height="10" rx="2.5" stroke="currentColor" stroke-width="1.4"/><rect x="3" y="3" width="15" height="6" rx="1" fill="currentColor"/><rect x="21" y="4" width="2" height="4" rx="0.8" fill="currentColor"/></svg>
+                </span>
+              </div>
+              <img id="demoImg" src="./assets/demo-chat-light.png" alt="Scion chat screen showing live checklist progress">
+              <div class="home-bar" aria-hidden="true"></div>
+            </div>
           </div>
         </div>
 
